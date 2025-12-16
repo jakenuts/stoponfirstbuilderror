@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommandTable xmlns="http://schemas.microsoft.com/VisualStudio/2005-10-18/CommandTable" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <Extern href="stdidcmd.h"/>
+  <Extern href="vsshlids.h"/>
+
+  <Commands package="guidStopOnFirstBuildErrorPackage">
+    <Groups>
+      <Group guid="guidStopOnFirstBuildErrorCmdSet" id="StopOnFirstBuildErrorMenuGroup" priority="0x0600">
+        <Parent guid="guidSHLMainMenu" id="IDM_VS_MENU_BUILD"/>
+      </Group>
+    </Groups>
+
+    <Buttons>
+      <Button guid="guidStopOnFirstBuildErrorCmdSet" id="ToggleEnabledCommandId" priority="0x0100" type="Button">
+        <Parent guid="guidStopOnFirstBuildErrorCmdSet" id="StopOnFirstBuildErrorMenuGroup" />
+        <Strings>
+          <ButtonText>Stop On First Build Error</ButtonText>
+        </Strings>
+      </Button>
+      <Button guid="guidToggleShowErrorListCmdSet" id="ToggleShowErrorListCommandId" priority="0x0101" type="Button">
+        <Parent guid="guidStopOnFirstBuildErrorCmdSet" id="StopOnFirstBuildErrorMenuGroup" />
+        <Strings>
+          <ButtonText>Show Error List on Build Error</ButtonText>
+        </Strings>
+      </Button>
+    </Buttons>
+  </Commands>
+
+  <Symbols>
+    <GuidSymbol name="guidStopOnFirstBuildErrorPackage" value="{a1b2c3d4-e5f6-7890-abcd-ef1234567890}" />
+
+    <GuidSymbol name="guidStopOnFirstBuildErrorCmdSet" value="{b2c3d4e5-f6a7-8901-bcde-f12345678901}">
+      <IDSymbol name="StopOnFirstBuildErrorMenuGroup" value="0x1020" />
+      <IDSymbol name="ToggleEnabledCommandId" value="0x0100" />
+    </GuidSymbol>
+
+    <GuidSymbol name="guidToggleShowErrorListCmdSet" value="{c3d4e5f6-a7b8-9012-cdef-123456789012}">
+      <IDSymbol name="ToggleShowErrorListCommandId" value="0x0101" />
+    </GuidSymbol>
+  </Symbols>
+</CommandTable>
